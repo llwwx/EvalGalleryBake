@@ -1,0 +1,1 @@
+{"title":"Scientific workflow verification","items":[{"title":"Spectral continuum","caption":"Synthetic triangular absorption fixture","image":"continuum.png","metrics":{"peak_depth":0.5,"absorption_area":0.75}},{"title":"Tiling planner","caption":"Synthetic exact coverage test","image":"tiles.png","metrics":{"owned_pixels":63,"tiles":6}}]}
