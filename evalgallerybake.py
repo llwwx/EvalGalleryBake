@@ -11,14 +11,21 @@ def bake(manifest, root):
     def esc(x):
         return html.escape(str(x), quote=True)
 
-    title = manifest["title"]
-    items = manifest["items"]
+    if not isinstance(manifest, dict):
+        raise ValueError("manifest object required")
+    title = manifest.get("title")
+    items = manifest.get("items")
     if not isinstance(title, str) or not isinstance(items, list) or not 1 <= len(items) <= 40:
         raise ValueError("invalid gallery")
     root = Path(root).resolve()
     cards = []
     total = 0
     for item in items:
+        if (
+            not isinstance(item, dict)
+            or not {"title", "caption", "image", "metrics"} <= item.keys()
+        ):
+            raise ValueError("each card needs title, caption, image and metrics")
         name = item["image"]
         if (
             not isinstance(name, str)
@@ -32,7 +39,10 @@ def bake(manifest, root):
         p = (root / name).resolve()
         if not p.is_relative_to(root) or not p.is_file() or p.stat().st_size > 2 * 1024 * 1024:
             raise ValueError("unsafe image or size")
-        data = p.read_bytes()
+        with p.open("rb") as source:
+            data = source.read(2 * 1024 * 1024 + 1)
+        if len(data) > 2 * 1024 * 1024:
+            raise ValueError("image grew beyond size limit")
         total += len(data)
         if total > 20 * 1024 * 1024:
             raise ValueError("total image limit")
@@ -47,7 +57,9 @@ def bake(manifest, root):
             raise ValueError("only PNG/JPEG")
         metrics = item["metrics"]
         if not isinstance(metrics, dict) or any(
-            isinstance(v, bool) or not isinstance(v, (int, float)) or not math.isfinite(v)
+            isinstance(v, bool)
+            or not isinstance(v, (int, float))
+            or (isinstance(v, float) and not math.isfinite(v))
             for v in metrics.values()
         ):
             raise ValueError("numeric metrics required")
@@ -71,18 +83,52 @@ def bake(manifest, root):
     )
 
 
+def _unique_object(pairs):
+    obj = {}
+    for key, value in pairs:
+        if key in obj:
+            raise ValueError(f"duplicate JSON key: {key}")
+        obj[key] = value
+    return obj
+
+
+def _finite_number(token):
+    import math
+
+    value = float(token)
+    if not math.isfinite(value):
+        raise ValueError("nonfinite JSON number")
+    return value
+
+
+def _read_json(text):
+
+    return json.loads(
+        text,
+        object_pairs_hook=_unique_object,
+        parse_constant=_finite_number,
+        parse_float=_finite_number,
+    )
+
+
 def main(argv=None):
-    a = argparse.ArgumentParser()
+    a = argparse.ArgumentParser(
+        description="Bake an immutable self-contained evaluation gallery from trusted local PNG/JPEG outputs."
+    )
+    a.add_argument("--version", action="version", version="evalgallerybake 0.1.0")
     a.add_argument("manifest", type=Path)
     a.add_argument("--out", required=True, type=Path)
     ns = a.parse_args(argv)
     try:
-        page = bake(json.loads(ns.manifest.read_text(encoding="utf8")), ns.manifest.parent)
+        page = bake(_read_json(ns.manifest.read_text(encoding="utf8")), ns.manifest.parent)
         with ns.out.open("x", encoding="utf8") as f:
             f.write(page)
         print("wrote gallery")
         return 0
-    except (ValueError, OSError, KeyError, TypeError) as e:
+    except FileExistsError:
+        print("input error: output already exists")
+        return 2
+    except (ValueError, OSError, RecursionError) as e:
         print("input error:", e)
         return 2
 

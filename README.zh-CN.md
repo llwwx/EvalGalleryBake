@@ -1,5 +1,129 @@
-# EvalGalleryBake · 实验结果离线图廊构建器
+<p align="center">
+  <img src="assets/banner.zh-CN.svg" alt="EvalGalleryBake · 评估  /  离线图册" width="960">
+</p>
 
-![实际验证结果](assets/demo.svg)
+<h1 align="center">EvalGalleryBake</h1>
 
-实验结果离线图廊构建器。Python 3.11+，先在仓库目录执行 `python -m pip install .`。接入和运行方式见[英文完整说明](README.md)。附带测试、源码和 0BSD 许可证。
+<p align="center"><strong>用一个文件同时查看图表与指标。</strong></p>
+
+<p align="center"><img src="assets/badges.zh-CN.svg" alt="Python 3.11+ · 运行依赖 0 · 版本 0.1.0 · Ruff 0.17.8 · 许可 0BSD" width="537"></p>
+
+<p align="center"><a href="README.md">English</a> · <strong>简体中文</strong> · <a href="examples/">示例</a> · <a href="tests/">测试</a></p>
+
+[快速开始](#快速开始) · [集成方式](#集成方式) · [输入与输出](#输入与输出) · [命令行参考](#命令行参考) · [适用范围与限制](#适用范围与限制) · [开发与验证](#开发与验证)
+
+## 为什么使用 EvalGalleryBake
+
+随附图册把合成吸收曲线与峰深放在一起，也把分块方案与像素数放在一起。将生成的 HTML 移到别处，两张图仍能离线显示。
+
+- 图片目录移动后，审阅者打开报告发现图丢了。
+- 指标表与对应图表分离，难以逐一核对。
+- 重新生成的图片沿用旧文件名，字节内容却发生变化。
+
+![按清单顺序排列的两张图卡](assets/concept.zh-CN.svg)
+
+## 快速开始
+
+在仓库根目录运行，使用 Python 3.11+ · 仅需标准库。
+
+重复运行可检查覆盖保护。第二次调用预期退出 `2`。下方 JSON 示例仅选取完整清单中的第一张图卡。
+
+```bash
+python -m pip install .
+evalgallerybake examples/manifest.json --out gallery.html
+```
+
+![实测命令行输出与退出码 · EvalGalleryBake](assets/demo.zh-CN.svg)
+
+原始示例见[集成记录](examples/integration-receipt.json)。
+
+## 集成方式
+
+从清单目录解析图片路径，检查 PNG 或 JPEG 文件头及字节限制，再将图片作为 Base64 数据 URI 嵌入页面。图卡沿用输入顺序，标题和指标名会转义，每张卡片都可展开查看 SHA-256。
+
+```python
+import json
+from pathlib import Path
+from evalgallerybake import bake
+
+root = Path("examples")
+spec = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
+page = bake(spec, root)
+assert page == (root / "gallery.html").read_text(encoding="utf-8")
+assert page.count("<article>") == 2
+```
+
+[完整清单](examples/manifest.json) · [已保存的 HTML](examples/gallery.html) · [图册截图](assets/gallery.png)。可在本地打开生成的 HTML。直接运行源码时使用 `python evalgallerybake.py examples/manifest.json --out preview.html`。
+
+安装完成后，可在工作流中加入这一步。
+
+```yaml
+- name: Bake the gallery
+  run: python -m evalgallerybake examples/manifest.json --out report.html
+```
+
+## 输入与输出
+
+| 字段 | 约束与含义 |
+|---|---|
+| `title, items` | 字符串标题，1 至 40 张图卡。拒绝重复 JSON 键。 |
+| `image` | 清单目录内的 PNG 或 JPEG 相对路径。单张最多 2 MiB，图卡累计最多 20 MiB。 |
+| `title, caption, metrics` | 每张卡需要标题、图注和从指标名到有限数值的映射。不接受布尔值。 |
+| `HTML` | 独立页面，包含图像、指标和原始图片摘要。 |
+
+```json
+{
+  "title": "Scientific workflow verification",
+  "items": [
+    {
+      "title": "Spectral continuum",
+      "caption": "Synthetic triangular absorption fixture",
+      "image": "continuum.png",
+      "metrics": {
+        "peak_depth": 0.5,
+        "absorption_area": 0.75
+      }
+    }
+  ]
+}
+```
+
+## 命令行参考
+
+| 参数 | 作用 |
+|---|---|
+| `manifest` | JSON 清单路径。 |
+| `--out FILE` | 新建 HTML 文件，拒绝覆盖已有目标。 |
+| `--version` | 显示版本号。 |
+| `-h, --help` | 查看参数和用法。 |
+
+| 退出码 | 含义 |
+|---|---|
+| `0` | 图册已生成。 |
+| `2` | 输入无效、文件不可用或目标已存在。 |
+
+## 适用范围与限制
+
+请使用可信图片。文件头无法验证整张图的有效性。页面直接展示提供的指标，不会重新计算。编码后的 HTML 可能大于原始输入文件。
+
+## 开发与验证
+
+请在独立环境中运行，并确保 `dist/` 为空。[CI](.github/workflows/ci.yml) 覆盖 Linux、Windows 和 macOS 上的 Python 3.11、3.12。
+
+```bash
+python -m pip install build "ruff==0.17.8"
+ruff check .
+ruff format --check .
+python -m build
+python -m pip install dist/*.whl
+python -m unittest discover -s tests -v
+python tools/check_release.py
+```
+
+上面的 wheel 通配符适用于 Bash。在 PowerShell 中请填写生成的 wheel 文件完整路径。
+
+[贡献说明](CONTRIBUTING.md) · [变更记录](CHANGELOG.md) · [GitHub Actions](https://github.com/llwwx/EvalGalleryBake/actions/workflows/ci.yml)
+
+## 许可证
+
+[0BSD](LICENSE)
