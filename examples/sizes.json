@@ -1,0 +1,25 @@
+{
+  "title": "Compare exported figure sizes",
+  "items": [
+    {
+      "title": "Spectral continuum",
+      "caption": "Synthetic triangular absorption fixture",
+      "image": "continuum.png",
+      "sha256": "23e195f2db1d47aca3ccf3f22c5ea21852d60074d4f881e6ad9d8b4d37545b03",
+      "metrics": {
+        "image_bytes": 69481,
+        "peak_depth": 0.5
+      }
+    },
+    {
+      "title": "Tiling planner",
+      "caption": "Synthetic exact coverage test",
+      "image": "tiles.png",
+      "sha256": "f63be7f9579b28df8696d87290fa9470ece35b9ef58988a8a3a5d9d78839c6fa",
+      "metrics": {
+        "image_bytes": 68652,
+        "tiles": 6
+      }
+    }
+  ]
+}

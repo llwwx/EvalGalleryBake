@@ -12,6 +12,19 @@
 
 [快速开始](#快速开始) · [集成方式](#集成方式) · [输入与输出](#输入与输出) · [命令行参考](#命令行参考) · [适用范围与限制](#适用范围与限制) · [开发与验证](#开发与验证)
 
+**一分钟对比两张导出图** · 用[实测字节数](examples/sizes.json)按文件大小排序。在本地打开 `sizes.html`，点击表格即可跳转到相应图卡。
+
+```bash
+python evalgallerybake.py examples/sizes.json --rank-by image_bytes --lower-is-better --out sizes.html
+```
+
+```text
+wrote gallery
+ranked 2 cards by image_bytes (lower first)
+```
+
+`tiles.png` 以 68,652 字节排在第一位。摘要用于核对图片，排名取自清单中填写的指标。
+
 ## 为什么使用 EvalGalleryBake
 
 随附图册把合成吸收曲线与峰深放在一起，也把分块方案与像素数放在一起。将生成的 HTML 移到别处，两张图仍能离线显示。
@@ -62,6 +75,21 @@ assert page.count("<article>") == 2
   run: python -m evalgallerybake examples/manifest.json --out report.html
 ```
 
+### 跨图卡比较同一指标
+
+```python
+import json
+from pathlib import Path
+from evalgallerybake import bake
+
+root = Path("examples")
+spec = json.loads((root / "sizes.json").read_text(encoding="utf-8"))
+page = bake(spec, root, rank_by="image_bytes", lower_is_better=True)
+assert page.index('href="#card-2"') < page.index('href="#card-1"')
+```
+
+所有图卡都须提供待比较的指标，并使用可比的单位。同值项目保留原顺序且共享名次，例如 1、1、3。下方图卡仍按清单顺序排列。可选的 `sha256` 字段应填图片原始字节的 64 位十六进制摘要。缺少排序指标或摘要不符时，程序会在创建输出文件之前停止。
+
 ## 输入与输出
 
 | 字段 | 约束与含义 |
@@ -93,6 +121,8 @@ assert page.count("<article>") == 2
 | 参数 | 作用 |
 |---|---|
 | `manifest` | JSON 清单路径。 |
+| `--rank-by METRIC` | 增加带跳转链接的排名表，默认从高到低。 |
+| `--lower-is-better` | 从低到高排列，须与 `--rank-by` 同用。 |
 | `--out FILE` | 新建 HTML 文件，拒绝覆盖已有目标。 |
 | `--version` | 显示版本号。 |
 | `-h, --help` | 查看参数和用法。 |

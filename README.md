@@ -12,6 +12,19 @@
 
 [Quick start](#quick-start) · [Integration](#integration) · [Data contract](#data-contract) · [CLI reference](#cli-reference) · [Scope and limits](#scope-and-limits) · [Development and verification](#development-and-verification)
 
+**One-minute comparison** · Rank two exported figures by file size using [measured byte counts](examples/sizes.json). Open `sizes.html` locally to jump from a table entry to its card.
+
+```bash
+python evalgallerybake.py examples/sizes.json --rank-by image_bytes --lower-is-better --out sizes.html
+```
+
+```text
+wrote gallery
+ranked 2 cards by image_bytes (lower first)
+```
+
+`tiles.png` ranks first at 68,652 bytes. Digest pins check the supplied images. The ranking uses the metric values in your manifest.
+
 ## Why EvalGalleryBake?
 
 The bundled gallery pairs a synthetic absorption curve with its peak depth and a tiling plan with its pixel count. Move the generated HTML to another folder and both figures still render offline.
@@ -62,6 +75,21 @@ After installation, add this step to your workflow.
   run: python -m evalgallerybake examples/manifest.json --out report.html
 ```
 
+### Compare a metric across cards
+
+```python
+import json
+from pathlib import Path
+from evalgallerybake import bake
+
+root = Path("examples")
+spec = json.loads((root / "sizes.json").read_text(encoding="utf-8"))
+page = bake(spec, root, rank_by="image_bytes", lower_is_better=True)
+assert page.index('href="#card-2"') < page.index('href="#card-1"')
+```
+
+All cards must contain the ranking metric in comparable units. Equal values retain their original order and share a rank, for example 1, 1, 3. Cards remain in manifest order. Each optional `sha256` pin is a 64-digit hexadecimal digest of the image bytes. A missing metric or mismatched pin stops generation before the output file is created.
+
 ## Data contract
 
 | Field | Contract |
@@ -93,6 +121,8 @@ After installation, add this step to your workflow.
 | Argument | Behavior |
 |---|---|
 | `manifest` | Input JSON path. |
+| `--rank-by METRIC` | Add a linked ranking table, highest first. |
+| `--lower-is-better` | Put smaller values first. Requires `--rank-by`. |
 | `--out FILE` | Create a fresh HTML file, refusing to replace existing files. |
 | `--version` | Show the release version. |
 | `-h, --help` | List options and usage. |
