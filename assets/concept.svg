@@ -1,36 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 960 344" role="img" aria-labelledby="title desc">
-<title id="title">EvalGalleryBake · Two cards in manifest order</title>
-<desc id="desc">Spectral continuum / continuum.png / peak_depth = 0.5 / absorption_area = 0.75 / Tiling planner / tiles.png / owned_pixels = 63 / tiles = 6</desc>
-<defs><linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e35"/><stop offset="1" stop-color="#080f1e"/></linearGradient><radialGradient id="a"><stop stop-color="#bfacff" stop-opacity=".11"/><stop offset="1" stop-color="#bfacff" stop-opacity="0"/></radialGradient></defs>
-<rect x="0" y="0" width="960" height="344" rx="18" fill="url(#base)" stroke="none"/>
-<rect x="330" y="0" width="630" height="344" rx="18" fill="url(#a)" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="316" viewBox="0 0 960 316" role="img" aria-labelledby="title desc">
+<title id="title">The ranking changes while the figures stay in place</title>
+<desc id="desc">The ranking changes while the figures stay in place</desc>
+<defs>
+</defs>
 <g xml:space="preserve">
-<text x="34" y="46" text-anchor="start" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="25" font-weight="700">Two cards in manifest order</text>
-<rect x="30" y="70" width="439" height="248" rx="13" fill="#0e1d32" stroke="#28425e"/>
-<text x="52" y="106" text-anchor="start" fill="#68e9c0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="18" font-weight="680">Spectral continuum</text>
-<text x="52" y="143" text-anchor="start" fill="#adc0d5" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="16.5" font-weight="500">continuum.png</text>
-<text x="52" y="257" text-anchor="start" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="24" font-weight="670">peak_depth = 0.5</text>
-<text x="52" y="293" text-anchor="start" fill="#68e9c0" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" font-weight="540">absorption_area = 0.75</text>
-<rect x="53" y="168" width="115" height="39" rx="7" fill="#243954" stroke="none"/>
-<text x="110.5" y="193" text-anchor="middle" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="650">manifest</text>
-<path d="M173 184l4 4-4 4" fill="none" stroke="#7996b7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="184" y="168" width="115" height="39" rx="7" fill="#68e9c0" stroke="none"/>
-<text x="241.5" y="193" text-anchor="middle" fill="#0b1425" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="650">image</text>
-<path d="M304 184l4 4-4 4" fill="none" stroke="#7996b7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="316" y="168" width="115" height="39" rx="7" fill="#243954" stroke="none"/>
-<text x="373.5" y="193" text-anchor="middle" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="650">HTML</text>
-<rect x="491" y="70" width="439" height="248" rx="13" fill="#0e1d32" stroke="#28425e"/>
-<text x="513" y="106" text-anchor="start" fill="#ffae86" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="18" font-weight="680">Tiling planner</text>
-<text x="513" y="143" text-anchor="start" fill="#adc0d5" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="16.5" font-weight="500">tiles.png</text>
-<text x="513" y="257" text-anchor="start" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="24" font-weight="670">owned_pixels = 63</text>
-<text x="513" y="293" text-anchor="start" fill="#ffae86" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" font-weight="540">tiles = 6</text>
-<rect x="514" y="168" width="115" height="39" rx="7" fill="#243954" stroke="none"/>
-<text x="571.5" y="193" text-anchor="middle" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="650">manifest</text>
-<path d="M634 184l4 4-4 4" fill="none" stroke="#7996b7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="645" y="168" width="115" height="39" rx="7" fill="#ffae86" stroke="none"/>
-<text x="702.5" y="193" text-anchor="middle" fill="#0b1425" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="650">image</text>
-<path d="M765 184l4 4-4 4" fill="none" stroke="#7996b7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="777" y="168" width="115" height="39" rx="7" fill="#243954" stroke="none"/>
-<text x="834.5" y="193" text-anchor="middle" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="650">HTML</text>
+<rect x="0" y="0" width="960" height="316" rx="0" fill="#ffffff"/>
+<text x="27" y="43" font-size="26" fill="#17191f" font-weight="700" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start">File size, smallest first</text>
+<text x="571" y="43" font-size="26" fill="#17191f" font-weight="700" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start">Figure order</text>
+<circle cx="47" cy="112" r="18" fill="#005fc0"/>
+<text x="47" y="118" font-size="18" fill="#ffffff" font-weight="700" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">1</text>
+<text x="88" y="119" font-size="20" fill="#17191f" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">tiles.png</text>
+<text x="372" y="119" font-size="19" fill="#005fc0" font-weight="650" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="end">68,652</text>
+<path d="M395 112 C470 112 475 203 550 203" fill="none" stroke="#ffffff" stroke-width="11"/>
+<path d="M395 112 C470 112 475 203 550 203" fill="none" stroke="#005fc0" stroke-width="2.8"/>
+<circle cx="550" cy="203" r="5" fill="#005fc0"/>
+<rect x="570" y="171" width="362" height="64" rx="12" fill="#f5f6f8"/>
+<text x="589" y="209" font-size="19" fill="#005fc0" font-weight="650" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">02</text>
+<text x="648" y="210" font-size="21" fill="#17191f" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start">Tiling planner</text>
+<circle cx="47" cy="203" r="18" fill="#644d94"/>
+<text x="47" y="209" font-size="18" fill="#ffffff" font-weight="700" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">2</text>
+<text x="88" y="210" font-size="20" fill="#17191f" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">continuum.png</text>
+<text x="372" y="210" font-size="19" fill="#644d94" font-weight="650" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="end">69,481</text>
+<path d="M395 203 C470 203 475 112 550 112" fill="none" stroke="#ffffff" stroke-width="11"/>
+<path d="M395 203 C470 203 475 112 550 112" fill="none" stroke="#644d94" stroke-width="2.8"/>
+<circle cx="550" cy="112" r="5" fill="#644d94"/>
+<rect x="570" y="80" width="362" height="64" rx="12" fill="#f5f6f8"/>
+<text x="589" y="118" font-size="19" fill="#644d94" font-weight="650" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">01</text>
+<text x="648" y="119" font-size="21" fill="#17191f" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start">Spectral continuum</text>
+<line x1="27" y1="254" x2="932" y2="254" stroke="#dce1e8" stroke-width="1"/>
+<text x="26" y="294" font-size="19" fill="#575c66" font-weight="500" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start">Follow the first row to Figure 02. Its image is 829 bytes smaller.</text>
 </g>
 </svg>

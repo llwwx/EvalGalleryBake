@@ -1,30 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title desc">
-<title id="title">EvalGalleryBake · 评估  /  离线图册</title>
-<desc id="desc">用一个文件同时查看图表与指标。</desc>
-<defs><linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e35"/><stop offset="1" stop-color="#080f1e"/></linearGradient><radialGradient id="a"><stop stop-color="#bfacff" stop-opacity=".11"/><stop offset="1" stop-color="#bfacff" stop-opacity="0"/></radialGradient></defs>
-<rect x="0" y="0" width="960" height="280" rx="18" fill="url(#base)" stroke="none"/>
-<rect x="330" y="0" width="630" height="280" rx="18" fill="url(#a)" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="291" viewBox="0 0 960 291" role="img" aria-labelledby="title desc">
+<title id="title">让两幅研究图表与指标同行</title>
+<desc id="desc">让两幅研究图表与指标同行</desc>
+<defs>
+</defs>
 <g xml:space="preserve">
-<g transform="translate(43 39)">
-<path d="M1 2h7v16H1zM12 2h7v16h-7z" fill="none" stroke="#bfacff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<text x="79" y="56" text-anchor="start" fill="#bfacff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="15" font-weight="680">评估  /  离线图册</text>
-<text x="40" y="126" text-anchor="start" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="48" font-weight="750">EvalGalleryBake</text>
-<text x="42" y="166" text-anchor="start" fill="#adc0d5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="20" font-weight="500">用一个文件同时查看图表与指标。</text>
-<rect x="42" y="207" width="113" height="32" rx="8" fill="#152843" stroke="#28425e"/>
-<text x="98.5" y="228" text-anchor="middle" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="14" font-weight="600">PNG / JPEG</text>
-<rect x="165" y="207" width="84" height="32" rx="8" fill="#152843" stroke="#28425e"/>
-<text x="207.0" y="228" text-anchor="middle" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="14" font-weight="600">内嵌图片</text>
-<rect x="259" y="207" width="84" height="32" rx="8" fill="#152843" stroke="#28425e"/>
-<text x="301.0" y="228" text-anchor="middle" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="14" font-weight="600">SHA-256</text>
-<rect x="553" y="27" width="380" height="226" rx="13" fill="#112239" stroke="#28425e"/>
-<circle cx="581" cy="57" r="5" fill="#bfacff"/>
-<text x="597" y="63" text-anchor="start" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="17" font-weight="620">离线图册</text>
-<path d="M578 81h330" fill="none" stroke="#28425e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="578" y="145" text-anchor="start" fill="#bfacff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="51" font-weight="700">2</text>
-<text x="580" y="175" text-anchor="start" fill="#adc0d5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="17" font-weight="500">张图卡</text>
-<path d="M578 193h330" fill="none" stroke="#28425e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="580" y="229" text-anchor="start" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="15" font-weight="500">peak_depth 0.5</text>
-<text x="908" y="229" text-anchor="end" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="15" font-weight="500">tiles 6</text>
+<rect x="0" y="0" width="960" height="291" rx="0" fill="#f5f6f8"/>
+<text x="37" y="50" font-size="16" fill="#005fc0" font-weight="650" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start" letter-spacing="0.8">离线图册   /   HTML</text>
+<text x="34" y="125" font-size="48" fill="#17191f" font-weight="700" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start" letter-spacing="-1.5">两张图表，</text>
+<text x="34" y="181" font-size="48" fill="#17191f" font-weight="700" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start" letter-spacing="-1.5">一份文件。</text>
+<text x="36" y="247" font-size="19" fill="#575c66" font-weight="550" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start">用浏览器打开，离线也能查看。</text>
+<rect x="394" y="28" width="255" height="235" rx="16" fill="#ffffff" stroke="#dce1e8" stroke-width="1.4"/>
+<text x="414" y="66" font-size="21" fill="#17191f" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start">Spectral continuum</text>
+<line x1="413" y1="112" x2="630" y2="112" stroke="#8698bb" stroke-width="1.5" stroke-dasharray="5 3"/>
+<path d="M414 112 H465 L521 172 L578 112 H628" fill="#d6eaff" stroke="#005fc0" stroke-width="3"/>
+<circle cx="521" cy="172" r="5" fill="#005fc0"/>
+<line x1="414" y1="209" x2="629" y2="209" stroke="#dce1e8" stroke-width="1"/>
+<text x="415" y="240" font-size="16" fill="#575c66" font-weight="500" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">peak_depth</text>
+<text x="625" y="242" font-size="23" fill="#17191f" font-weight="700" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="end">0.5</text>
+<rect x="667" y="28" width="255" height="235" rx="16" fill="#ffffff" stroke="#dce1e8" stroke-width="1.4"/>
+<text x="687" y="66" font-size="21" fill="#17191f" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start">Tiling planner</text>
+<rect x="711" y="95" width="17" height="11" rx="1" fill="#1568b0"/>
+<rect x="730" y="95" width="17" height="11" rx="1" fill="#1568b0"/>
+<rect x="749" y="95" width="17" height="11" rx="1" fill="#1568b0"/>
+<rect x="768" y="95" width="17" height="11" rx="1" fill="#b9d3f7"/>
+<rect x="787" y="95" width="17" height="11" rx="1" fill="#b9d3f7"/>
+<rect x="806" y="95" width="17" height="11" rx="1" fill="#b9d3f7"/>
+<rect x="825" y="95" width="17" height="11" rx="1" fill="#257584"/>
+<rect x="844" y="95" width="17" height="11" rx="1" fill="#257584"/>
+<rect x="863" y="95" width="17" height="11" rx="1" fill="#257584"/>
+<rect x="711" y="108" width="17" height="11" rx="1" fill="#1568b0"/>
+<rect x="730" y="108" width="17" height="11" rx="1" fill="#1568b0"/>
+<rect x="749" y="108" width="17" height="11" rx="1" fill="#1568b0"/>
+<rect x="768" y="108" width="17" height="11" rx="1" fill="#b9d3f7"/>
+<rect x="787" y="108" width="17" height="11" rx="1" fill="#b9d3f7"/>
+<rect x="806" y="108" width="17" height="11" rx="1" fill="#b9d3f7"/>
+<rect x="825" y="108" width="17" height="11" rx="1" fill="#257584"/>
+<rect x="844" y="108" width="17" height="11" rx="1" fill="#257584"/>
+<rect x="863" y="108" width="17" height="11" rx="1" fill="#257584"/>
+<rect x="711" y="121" width="17" height="11" rx="1" fill="#1568b0"/>
+<rect x="730" y="121" width="17" height="11" rx="1" fill="#1568b0"/>
+<rect x="749" y="121" width="17" height="11" rx="1" fill="#1568b0"/>
+<rect x="768" y="121" width="17" height="11" rx="1" fill="#b9d3f7"/>
+<rect x="787" y="121" width="17" height="11" rx="1" fill="#b9d3f7"/>
+<rect x="806" y="121" width="17" height="11" rx="1" fill="#b9d3f7"/>
+<rect x="825" y="121" width="17" height="11" rx="1" fill="#257584"/>
+<rect x="844" y="121" width="17" height="11" rx="1" fill="#257584"/>
+<rect x="863" y="121" width="17" height="11" rx="1" fill="#257584"/>
+<rect x="711" y="134" width="17" height="11" rx="1" fill="#1568b0"/>
+<rect x="730" y="134" width="17" height="11" rx="1" fill="#1568b0"/>
+<rect x="749" y="134" width="17" height="11" rx="1" fill="#1568b0"/>
+<rect x="768" y="134" width="17" height="11" rx="1" fill="#b9d3f7"/>
+<rect x="787" y="134" width="17" height="11" rx="1" fill="#b9d3f7"/>
+<rect x="806" y="134" width="17" height="11" rx="1" fill="#b9d3f7"/>
+<rect x="825" y="134" width="17" height="11" rx="1" fill="#257584"/>
+<rect x="844" y="134" width="17" height="11" rx="1" fill="#257584"/>
+<rect x="863" y="134" width="17" height="11" rx="1" fill="#257584"/>
+<rect x="711" y="147" width="17" height="11" rx="1" fill="#9dd8da"/>
+<rect x="730" y="147" width="17" height="11" rx="1" fill="#9dd8da"/>
+<rect x="749" y="147" width="17" height="11" rx="1" fill="#9dd8da"/>
+<rect x="768" y="147" width="17" height="11" rx="1" fill="#296fc4"/>
+<rect x="787" y="147" width="17" height="11" rx="1" fill="#296fc4"/>
+<rect x="806" y="147" width="17" height="11" rx="1" fill="#296fc4"/>
+<rect x="825" y="147" width="17" height="11" rx="1" fill="#70b6cd"/>
+<rect x="844" y="147" width="17" height="11" rx="1" fill="#70b6cd"/>
+<rect x="863" y="147" width="17" height="11" rx="1" fill="#70b6cd"/>
+<rect x="711" y="160" width="17" height="11" rx="1" fill="#9dd8da"/>
+<rect x="730" y="160" width="17" height="11" rx="1" fill="#9dd8da"/>
+<rect x="749" y="160" width="17" height="11" rx="1" fill="#9dd8da"/>
+<rect x="768" y="160" width="17" height="11" rx="1" fill="#296fc4"/>
+<rect x="787" y="160" width="17" height="11" rx="1" fill="#296fc4"/>
+<rect x="806" y="160" width="17" height="11" rx="1" fill="#296fc4"/>
+<rect x="825" y="160" width="17" height="11" rx="1" fill="#70b6cd"/>
+<rect x="844" y="160" width="17" height="11" rx="1" fill="#70b6cd"/>
+<rect x="863" y="160" width="17" height="11" rx="1" fill="#70b6cd"/>
+<rect x="711" y="173" width="17" height="11" rx="1" fill="#9dd8da"/>
+<rect x="730" y="173" width="17" height="11" rx="1" fill="#9dd8da"/>
+<rect x="749" y="173" width="17" height="11" rx="1" fill="#9dd8da"/>
+<rect x="768" y="173" width="17" height="11" rx="1" fill="#296fc4"/>
+<rect x="787" y="173" width="17" height="11" rx="1" fill="#296fc4"/>
+<rect x="806" y="173" width="17" height="11" rx="1" fill="#296fc4"/>
+<rect x="825" y="173" width="17" height="11" rx="1" fill="#70b6cd"/>
+<rect x="844" y="173" width="17" height="11" rx="1" fill="#70b6cd"/>
+<rect x="863" y="173" width="17" height="11" rx="1" fill="#70b6cd"/>
+<line x1="687" y1="209" x2="902" y2="209" stroke="#dce1e8" stroke-width="1"/>
+<text x="688" y="240" font-size="16" fill="#575c66" font-weight="500" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">owned_pixels</text>
+<text x="898" y="242" font-size="23" fill="#17191f" font-weight="700" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="end">63</text>
 </g>
 </svg>

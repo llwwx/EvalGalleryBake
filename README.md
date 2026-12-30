@@ -1,18 +1,12 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="EvalGalleryBake · Evaluation  /  Offline gallery" width="960">
-</p>
-
 <h1 align="center">EvalGalleryBake</h1>
 
-<p align="center"><strong>Open the figures and their metrics in one file.</strong></p>
-
-<p align="center"><img src="assets/badges.svg" alt="Python 3.11+ · Dependencies 0 · Version 0.1.0 · Ruff 0.17.8 · License 0BSD" width="629"></p>
+<p align="center"><strong>Send figures, metrics and a ranking in one offline HTML file.</strong></p>
 
 <p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="examples/">Examples</a> · <a href="tests/">Tests</a></p>
 
-[Quick start](#quick-start) · [Integration](#integration) · [Data contract](#data-contract) · [CLI reference](#cli-reference) · [Scope and limits](#scope-and-limits) · [Development and verification](#development-and-verification)
+<p align="center"><img src="assets/banner.svg" alt="Illustrations of a synthetic absorption curve and six tiles covering 63 pixels." width="960"></p>
 
-**One-minute comparison** · Rank two exported figures by file size using [measured byte counts](examples/sizes.json). Open `sizes.html` locally to jump from a table entry to its card.
+**One-minute comparison** · Rank two exports by [measured byte counts](examples/sizes.json). Open `sizes.html` locally and select the first row to jump straight to the smaller figure.
 
 ```bash
 python evalgallerybake.py examples/sizes.json --rank-by image_bytes --lower-is-better --out sizes.html
@@ -25,6 +19,10 @@ ranked 2 cards by image_bytes (lower first)
 
 `tiles.png` ranks first at 68,652 bytes. Digest pins check the supplied images. The ranking uses the metric values in your manifest.
 
+<p align="center"><img src="assets/badges.svg" alt="Python 3.11+ · Dependencies 0 · Version 0.1.0 · Ruff 0.17.8 · License 0BSD" width="635"></p>
+
+[Quick start](#quick-start) · [Integration](#integration) · [Data contract](#data-contract) · [CLI reference](#cli-reference) · [Scope and limits](#scope-and-limits) · [Development and verification](#development-and-verification)
+
 ## Why EvalGalleryBake?
 
 The bundled gallery pairs a synthetic absorption curve with its peak depth and a tiling plan with its pixel count. Move the generated HTML to another folder and both figures still render offline.
@@ -33,7 +31,7 @@ The bundled gallery pairs a synthetic absorption curve with its peak depth and a
 - A metric table is detached from the corresponding plot.
 - A regenerated figure keeps its original filename but changes its bytes.
 
-![Two cards in manifest order](assets/concept.svg)
+![File sizes rank tiles.png first, but its card stays second in the gallery.](assets/concept.svg)
 
 ## Quick start
 
@@ -46,7 +44,7 @@ python -m pip install .
 evalgallerybake examples/manifest.json --out gallery.html
 ```
 
-![Recorded CLI output and exit codes for EvalGalleryBake](assets/demo.svg)
+![The CLI writes the first gallery, refuses to overwrite it and builds the ranked report under a new name.](assets/demo.svg)
 
 See the [integration receipt](examples/integration-receipt.json) for the original example.
 
@@ -76,6 +74,10 @@ After installation, add this step to your workflow.
 ```
 
 ### Compare a metric across cards
+
+![Offline ranking with both figure cards and their measured byte counts](assets/ranked.png)
+
+On wide screens, choose **Full width** to inspect small labels or **Side by side** to compare figures. Arrow keys switch views when the control has focus. Narrow screens show one column. Use **Back to ranking** to return to the table, and expand **Image SHA256** to inspect the digest. **Pin matched** appears only for a supplied, verified pin.
 
 ```python
 import json

@@ -1,18 +1,12 @@
-<p align="center">
-  <img src="assets/banner.zh-CN.svg" alt="EvalGalleryBake · 评估  /  离线图册" width="960">
-</p>
-
 <h1 align="center">EvalGalleryBake</h1>
 
-<p align="center"><strong>用一个文件同时查看图表与指标。</strong></p>
-
-<p align="center"><img src="assets/badges.zh-CN.svg" alt="Python 3.11+ · 运行依赖 0 · 版本 0.1.0 · Ruff 0.17.8 · 许可 0BSD" width="537"></p>
+<p align="center"><strong>用一份离线 HTML 交付图表、指标与排名。</strong></p>
 
 <p align="center"><a href="README.md">English</a> · <strong>简体中文</strong> · <a href="examples/">示例</a> · <a href="tests/">测试</a></p>
 
-[快速开始](#快速开始) · [集成方式](#集成方式) · [输入与输出](#输入与输出) · [命令行参考](#命令行参考) · [适用范围与限制](#适用范围与限制) · [开发与验证](#开发与验证)
+<p align="center"><img src="assets/banner.zh-CN.svg" alt="合成吸收曲线和覆盖 63 个像素的六个分块示意。" width="960"></p>
 
-**一分钟对比两张导出图** · 用[实测字节数](examples/sizes.json)按文件大小排序。在本地打开 `sizes.html`，点击表格即可跳转到相应图卡。
+**一分钟对比两张导出图** · 按[实测字节数](examples/sizes.json)升序排列。在本地打开 `sizes.html`，选择第一行即可跳到文件较小的图卡。
 
 ```bash
 python evalgallerybake.py examples/sizes.json --rank-by image_bytes --lower-is-better --out sizes.html
@@ -25,6 +19,10 @@ ranked 2 cards by image_bytes (lower first)
 
 `tiles.png` 以 68,652 字节排在第一位。摘要用于核对图片，排名取自清单中填写的指标。
 
+<p align="center"><img src="assets/badges.zh-CN.svg" alt="Python 3.11+ · 运行依赖 0 · 版本 0.1.0 · Ruff 0.17.8 · 许可 0BSD" width="531"></p>
+
+[快速开始](#快速开始) · [集成方式](#集成方式) · [输入与输出](#输入与输出) · [命令行参考](#命令行参考) · [适用范围与限制](#适用范围与限制) · [开发与验证](#开发与验证)
+
 ## 为什么使用 EvalGalleryBake
 
 随附图册把合成吸收曲线与峰深放在一起，也把分块方案与像素数放在一起。将生成的 HTML 移到别处，两张图仍能离线显示。
@@ -33,7 +31,7 @@ ranked 2 cards by image_bytes (lower first)
 - 指标表与对应图表分离，难以逐一核对。
 - 重新生成的图片沿用旧文件名，字节内容却发生变化。
 
-![按清单顺序排列的两张图卡](assets/concept.zh-CN.svg)
+![tiles.png 的字节数最少，图卡仍按原始顺序排在第二。](assets/concept.zh-CN.svg)
 
 ## 快速开始
 
@@ -46,7 +44,7 @@ python -m pip install .
 evalgallerybake examples/manifest.json --out gallery.html
 ```
 
-![实测命令行输出与退出码 · EvalGalleryBake](assets/demo.zh-CN.svg)
+![命令行写入首份图册，拒绝覆盖，再以新文件名生成带排名的报告。](assets/demo.zh-CN.svg)
 
 原始示例见[集成记录](examples/integration-receipt.json)。
 
@@ -76,6 +74,10 @@ assert page.count("<article>") == 2
 ```
 
 ### 跨图卡比较同一指标
+
+![离线排名表、两张图卡和实测文件字节数](assets/ranked.png)
+
+宽屏下用 **Full width** 放大查看小字，用 **Side by side** 并排对照。焦点在切换控件上时可用方向键选择。窄屏自动单列显示。点击 **Back to ranking** 返回排名表，展开 **Image SHA256** 查看摘要。仅在提供并通过摘要核验时显示 **Pin matched**。
 
 ```python
 import json

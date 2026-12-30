@@ -1,27 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img" aria-labelledby="title desc">
-<title id="title">EvalGalleryBake · 终端记录</title>
-<desc id="desc">evalgallerybake examples/manifest.json --out gallery.html · 0 / evalgallerybake examples/manifest.json --out gallery.html · 2</desc>
-<defs><linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e35"/><stop offset="1" stop-color="#080f1e"/></linearGradient><radialGradient id="a"><stop stop-color="#bfacff" stop-opacity=".11"/><stop offset="1" stop-color="#bfacff" stop-opacity="0"/></radialGradient></defs>
-<rect x="0" y="0" width="960" height="364" rx="18" fill="url(#base)" stroke="none"/>
-<rect x="330" y="0" width="630" height="364" rx="18" fill="url(#a)" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="359" viewBox="0 0 960 359" role="img" aria-labelledby="title desc">
+<title id="title">生成示例、防止覆盖并生成带排名的图册</title>
+<desc id="desc">生成示例、防止覆盖并生成带排名的图册</desc>
+<defs>
+</defs>
 <g xml:space="preserve">
-<rect x="19" y="18" width="922" height="328" rx="13" fill="#080f1b" stroke="#28425e"/>
-<circle cx="44" cy="42" r="5" fill="#ee9577"/>
-<circle cx="63" cy="42" r="5" fill="#eabe71"/>
-<circle cx="82" cy="42" r="5" fill="#6dc8b6"/>
-<text x="106" y="48" text-anchor="start" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="16" font-weight="620">EvalGalleryBake</text>
-<text x="912" y="48" text-anchor="end" fill="#adc0d5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="15" font-weight="600">本地示例  /  命令行</text>
-<path d="M20 66h920" fill="none" stroke="#28425e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="43" y="99" text-anchor="start" fill="#bfacff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="700">$</text>
-<text x="67" y="99" text-anchor="start" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="600">evalgallerybake examples/manifest.json --out gallery.html</text>
-<text x="67" y="135" text-anchor="start" fill="#68e9c0" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="17" font-weight="550">wrote gallery</text>
-<text x="67" y="169" text-anchor="start" fill="#adc0d5" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="520">退出码 0</text>
-<text x="911" y="169" text-anchor="end" fill="#adc0d5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="16" font-weight="540">已生成离线图册</text>
-<path d="M42 194h869" fill="none" stroke="#28425e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="43" y="229" text-anchor="start" fill="#bfacff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="700">$</text>
-<text x="67" y="229" text-anchor="start" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="600">evalgallerybake examples/manifest.json --out gallery.html</text>
-<text x="67" y="265" text-anchor="start" fill="#ffae86" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="17" font-weight="550">input error: output already exists</text>
-<text x="67" y="299" text-anchor="start" fill="#adc0d5" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="520">退出码 2</text>
-<text x="911" y="299" text-anchor="end" fill="#adc0d5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="16" font-weight="540">保留已有文件</text>
+<rect x="0" y="0" width="960" height="359" rx="0" fill="#121821"/>
+<text x="33" y="35" font-size="18" fill="#f1f3fa" font-weight="500" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">$ evalgallerybake examples/manifest.json --out gallery.html</text>
+<text x="53" y="73" font-size="19" fill="#b2d7ff" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">wrote gallery</text>
+<text x="925" y="73" font-size="16" fill="#b2d7ff" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="end">exit 0</text>
+<line x1="31" y1="101" x2="930" y2="101" stroke="#37434e" stroke-width="1"/>
+<text x="33" y="137" font-size="18" fill="#f1f3fa" font-weight="500" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">$ evalgallerybake examples/manifest.json --out gallery.html</text>
+<text x="53" y="175" font-size="19" fill="#ffb5a6" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">input error: output already exists</text>
+<text x="925" y="175" font-size="16" fill="#ffb5a6" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="end">exit 2</text>
+<line x1="31" y1="203" x2="930" y2="203" stroke="#37434e" stroke-width="1"/>
+<text x="32" y="236" font-size="17" fill="#f1f3fa" font-weight="500" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">$ evalgallerybake examples/sizes.json --rank-by image_bytes</text>
+<text x="52" y="263" font-size="17" fill="#f1f3fa" font-weight="500" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">--lower-is-better --out sizes.html</text>
+<text x="52" y="298" font-size="19" fill="#b2d7ff" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">wrote gallery</text>
+<text x="52" y="328" font-size="19" fill="#b2d7ff" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">ranked 2 cards by image_bytes (lower first)</text>
+<text x="926" y="328" font-size="16" fill="#b2d7ff" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="end">exit 0</text>
 </g>
 </svg>
